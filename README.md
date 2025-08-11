@@ -1,34 +1,52 @@
-🚀 Subhankar Pani - App & Software Developer | Automation Tester
-<div align="center"> <img src="https://raw.githubusercontent.com/SubhankarPani/assets/main/tech-banner.gif" alt="Tech Banner" width="600"/> </div>
-🌟 About Me
-I’m Subhankar Pani, a passionate and versatile developer who just completed BTech in Computer Science and Engineering. I blend creativity and logic to build seamless applications and automated solutions. I am enthusiastic about learning new technologies and delivering high-quality software.
+👨‍💻 Subhankar Pani
+🚀 Full Stack Developer | Graphic Designer | ML Enthusiast | Automation Tester
 
-🎯 What I Do
-App Development 📱
-
-Software Development 💻
-
-Automation Testing 🤖
+Welcome to my GitHub! I'm Subhankar Pani, a passionate developer blending creativity and logic to build seamless applications and automated solutions. I specialize in crafting intuitive user interfaces, developing robust backend systems, and exploring the realms of machine learning.
 
 🛠️ Tech Stack
-Category	Technologies & Tools
-Programming	Java, Python, Dart
-Frontend	React.js, Flutter
-Backend	Spring Boot, FastAPI, Flask
-Mobile	Flutter
-Testing & Automation	Selenium, TestNG, Jenkins
-Cloud & Storage	Firebase, Cloudinary
-Animation & UI	Framer Motion
-Additional Skills	Machine Learning basics, REST API development
-🚀 Projects & Experience Highlights
-Developed Disaster Management Mobile Application
+🎨 Graphic Design
+Tools: Adobe Photoshop, Illustrator, Figma, Canva
 
-Created web solutions with React.js and Spring Boot
+💻 Frontend Development
+Languages: HTML, CSS, JavaScript
 
-Automated test cases to improve product quality and deployment speed
+Frameworks: React.js, Flutter
 
-Hands-on experience with continuous integration pipelines and cloud storage
+🖥️ Backend Development
+Languages: Java, Python, Dart
 
-🔗 Connect with Me
-<div align="center"> <a href="https://github.com/SubhankarPani"><img src="https://img.shields.io/badge/GitHub-subhankarpani-black?style=for-the-badge&logo=github" alt="GitHub"/></a> <a href="https://linkedin.com/in/subhankarpani"><img src="https://img.shields.io/badge/LinkedIn-Subhankar%20Pani-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a> <a href="mailto:subhankarpani@example.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/></a> </div>
-<p align="center">“Building the future, one line of code at a time.” 🚀</p>
+Frameworks: Spring Boot, FastAPI, Flask
+
+📊 Machine Learning
+Libraries: TensorFlow, scikit-learn, Pandas, NumPy
+
+☁️ Cloud & Storage
+Services: Firebase, Cloudinary
+
+🧩 UI/UX & Motion
+Tools: Framer Motion, Figma
+
+🧪 Projects
+🏢 Property Management Web Application
+Tech Stack: Spring Boot, React.js
+
+Description: Developed a comprehensive property management system that allows users to list, search, and manage properties efficiently.
+
+🍽️ SmartBite
+Tech Stack: Python, ML Libraries
+
+Description: An intelligent food recommendation system that suggests meals based on user preferences and dietary restrictions.
+
+📚 SmartTuition
+Tech Stack: React.js, Firebase
+
+Description: A full-stack application providing personalized tutoring services, including scheduling and progress tracking.
+
+📈 GitHub Stats
+
+📞 Let's Connect
+LinkedIn
+
+GitHub
+
+Feel free to explore my repositories and reach out for collaborations or discussions!
